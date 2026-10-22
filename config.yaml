@@ -13,7 +13,8 @@ split:
   test: 0.1
   embargo_minutes: 0      # set after choosing delta_t
 horizon:
-  delta_t_minutes: null   # estimated on training data only (Oct 23)
+  delta_t_minutes: null   # chosen after delta_t.py and validation
+  search_max_minutes: 120
 outputs:
   dir: outputs
 features:
@@ -24,3 +25,14 @@ features:
 regimes:
   off_threshold: 0.0
   extreme_threshold: 200.0   # flag only; spikes may be real startup transients
+  startup_minutes: null           # set after regimes.py prints settle times
+  recipe_change_minutes: null     # set after regimes.py prints settle times
+  recipe_cols:
+    - ST0_VARActAuftrag
+    - ST110_VAREx_0_SDickeSoll
+  recipe_tol: 0.5
+  settle_tol: 0.10
+  hold_minutes: 10
+  plateau_window_minutes: [60, 120]
+  startup_minutes: 45
+  recipe_change_minutes: 36
