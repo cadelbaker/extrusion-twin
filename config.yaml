@@ -1,0 +1,25 @@
+seed: 42
+data:
+  path: data/extrusion.csv
+  target: "ST110_VAREx_0_SDickeIst"
+  time_col: "Datum"
+  sampling_minutes: 2
+  max_gap_minutes: 10
+  min_segment_rows: 200
+split:
+  train: 0.8
+  val: 0.1
+  test: 0.1
+  embargo_steps: 0      # set after choosing delta_t
+horizon:
+  delta_t_steps: null   # estimated on training data only (Oct 23)
+outputs:
+  dir: outputs
+features:
+  exclude:
+    - ST110_VAREx_1_SDickeIst
+    - ST110_VAREx_2_SDickeIst
+    - ST110_VAREx_3_SDickeIst
+regimes:
+  off_threshold: 0.0
+  extreme_threshold: 200.0   # flag only; spikes may be real startup transients
