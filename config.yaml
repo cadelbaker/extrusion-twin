@@ -3,7 +3,7 @@ data:
   path: data/extrusion.csv
   target: "ST110_VAREx_0_SDickeIst"
   time_col: "Datum"
-  sampling_minutes: 2
+  sampling_minutes: 2.1667   # 130 s between samples; timestamps are truncated to the minute
   max_gap_minutes: 10
   min_segment_rows: 200
   date_format: "%d.%m.%Y %H:%M"
@@ -11,13 +11,15 @@ split:
   train: 0.8
   val: 0.1
   test: 0.1
-  embargo_minutes: 0      # set after choosing delta_t
+  embargo_minutes: null   # null = delta_t + longest rolling window
 horizon:
-  delta_t_minutes: null   # chosen after delta_t.py and validation
+  delta_t_minutes: 10
   search_max_minutes: 120
+  target_tolerance_minutes: 2
 outputs:
   dir: outputs
 features:
+  rolling_minutes: [10, 30]
   exclude:
     - ST110_VAREx_1_SDickeIst
     - ST110_VAREx_2_SDickeIst
@@ -34,5 +36,11 @@ regimes:
   settle_tol: 0.10
   hold_minutes: 10
   plateau_window_minutes: [60, 120]
-  startup_minutes: 45
-  recipe_change_minutes: 36
+  startup_minutes: 41
+  recipe_change_minutes: 35
+artifacts:
+  dir: artifacts
+evaluation:
+  levels: [0.5, 0.8, 0.9, 0.95]
+  block_rows: 200       # about 7 hours; longer than the settle times (35 to 41 minutes)
+  n_boot: 1000
