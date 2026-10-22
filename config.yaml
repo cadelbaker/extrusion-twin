@@ -6,13 +6,14 @@ data:
   sampling_minutes: 2
   max_gap_minutes: 10
   min_segment_rows: 200
+  date_format: "%d.%m.%Y %H:%M"
 split:
   train: 0.8
   val: 0.1
   test: 0.1
-  embargo_steps: 0      # set after choosing delta_t
+  embargo_minutes: 0      # set after choosing delta_t
 horizon:
-  delta_t_steps: null   # estimated on training data only (Oct 23)
+  delta_t_minutes: null   # estimated on training data only (Oct 23)
 outputs:
   dir: outputs
 features:

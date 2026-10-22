@@ -11,6 +11,7 @@ def load_data(cfg):
     df = pd.read_csv(cfg["data"]["path"])
     tc = cfg["data"].get("time_col")
     if tc:
-        df[tc] = pd.to_datetime(df[tc], format="%d.%m.%Y %H:%M")
+        df[tc] = pd.to_datetime(df[tc], format=cfg["data"]["date_format"])
         df = df.sort_values(tc).reset_index(drop=True)
     return df
+

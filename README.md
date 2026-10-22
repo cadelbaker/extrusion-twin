@@ -4,6 +4,18 @@ Uncertainty-aware digital twin for polymer extrusion: probabilistic film-thickne
 
 
 
+\## Setup
+
+Python 3.11.x (tested). From the repo root:
+
+&#x09;python -m venv .venv
+
+&#x09;.venv\\Scripts\\activate
+
+&#x09;python -m pip install -r requirements.txt
+
+
+
 \## Data
 
 Dataset: "Find a defect in the production extrusion line" by podsyp
