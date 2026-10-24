@@ -6,6 +6,7 @@ from sklearn.preprocessing import StandardScaler
 
 from ingest import load_data
 from regime_labels import label_regimes
+from rolling import add_rolling, rolling_columns
 from segments import add_segments
 
 
@@ -42,6 +43,11 @@ def make_supervised(df, cfg):
     df[feats] = df[feats].astype("float32")
     # causal forward-fill inside each segment only; the target is never filled
     df[feats] = df.groupby("segment")[feats].ffill()
+    cols = rolling_columns(cfg, feats)
+    if cols:
+        new = add_rolling(df, cols, cfg["features"]["rolling_minutes"], tc)
+        df = pd.concat([df, new], axis=1)
+        feats = feats + list(new.columns)
     df = df.copy()
 
     left = pd.DataFrame({"_i": df.index, "segment": df["segment"].to_numpy(),

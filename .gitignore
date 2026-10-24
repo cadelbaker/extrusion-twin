@@ -222,3 +222,5 @@ __marimo__/
 data/
 artifacts/
 outputs/
+artifacts_roll/
+outputs_roll/

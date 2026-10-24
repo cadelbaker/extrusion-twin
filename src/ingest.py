@@ -1,8 +1,11 @@
+import os
+
 import pandas as pd
 import yaml
 
 
 def load_config(path="config.yaml"):
+    path = os.environ.get("EXTRUSION_CONFIG", path)
     with open(path) as f:
         return yaml.safe_load(f)
 
