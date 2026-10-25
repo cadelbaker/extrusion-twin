@@ -224,3 +224,5 @@ artifacts/
 outputs/
 artifacts_roll/
 outputs_roll/
+logs/
+outputs_dt*/
