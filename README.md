@@ -24,5 +24,5 @@ URL: https://www.kaggle.com/datasets/podsyp/find-a-defect-in-the-production-extr
 
 License: CC BY-NC-ND 4.0
 
-The data is not included in this repository. Download extrusion.csv from the link above and place it at data/extrusion.csv before running the pipeline.
+The dataset is not included in this repository and is not redistributed. Download it from the link above and place it in data/. This project is for non-commercial academic use. All preprocessing (resampling and segmentation, regime labels, rolling features), models, forecasts and results here are the author's own work and are not endorsed by the dataset's author. Only aggregate result tables and figures are tracked in git; row-level predictions and replay files are kept private.
 
