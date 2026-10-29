@@ -6,15 +6,17 @@ Uncertainty-aware digital twin for polymer extrusion: probabilistic film-thickne
 
 \## Setup
 
-Python 3.11.x (tested). From the repo root:
-
-&#x09;python -m venv .venv
-
-&#x09;.venv\\Scripts\\activate
-
-&#x09;python -m pip install -r requirements.txt
+Use Python 3.11 (tested). Python 3.12 or newer has no prebuilt wheels for some pinned packages and the install fails. From the repo root:
 
 
+
+&#x20;       py -3.11 -m venv .venv
+
+&#x20;       .venv\\Scripts\\activate
+
+&#x20;       python -m pip install -r requirements.txt
+
+&#x20;       python -m pytest -q
 
 \## Data
 
