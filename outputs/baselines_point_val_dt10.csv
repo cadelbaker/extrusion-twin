@@ -1,0 +1,11 @@
+model,group,n,rmse,mae
+"Random Forest A, residual to setpoint",all,22612,13.5322502400292,4.239810970029734
+"Random Forest A, residual to setpoint",steady,18051,1.8782863846645932,0.52197541352211
+"Random Forest A, residual to setpoint",off,2497,25.73109007414497,20.97299667820042
+"Random Forest A, residual to setpoint",startup,1377,41.217752532422246,22.612234781489434
+"Random Forest A, residual to setpoint",recipe_change,687,11.086600810463004,4.282106936313444
+"ANN A, residual to setpoint",all,22612,14.487935087766557,6.37643350652524
+"ANN A, residual to setpoint",steady,18051,3.928771508242641,2.522260606882612
+"ANN A, residual to setpoint",off,2497,32.3854726237785,26.923117430342835
+"ANN A, residual to setpoint",startup,1377,35.62324209858113,19.65411432307097
+"ANN A, residual to setpoint",recipe_change,687,12.143508732587996,6.352035790794628

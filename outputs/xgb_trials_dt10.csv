@@ -1,0 +1,91 @@
+variant,trial,max_depth,learning_rate,subsample,colsample_bytree,min_child_weight,reg_lambda,best_iter,val_rmse,seconds
+"XGBoost A, raw target",0,4,0.1,0.9,0.8,5,20.0,41,13.587,3.2
+"XGBoost A, raw target",1,4,0.1,0.7,0.5,5,20.0,44,13.683,3.4
+"XGBoost A, raw target",2,8,0.1,1.0,1.0,5,1.0,20,14.512,4.1
+"XGBoost A, raw target",3,10,0.05,0.9,0.8,1,20.0,62,14.228,10.6
+"XGBoost A, raw target",4,10,0.05,0.9,1.0,5,5.0,48,15.106,8.6
+"XGBoost A, raw target",5,6,0.03,0.7,0.8,20,1.0,130,13.646,8.0
+"XGBoost A, raw target",6,10,0.1,0.7,0.8,1,20.0,17,14.466,7.2
+"XGBoost A, raw target",7,8,0.05,0.7,1.0,5,20.0,77,14.276,7.7
+"XGBoost A, raw target",8,8,0.1,1.0,0.5,5,5.0,29,14.128,4.6
+"XGBoost A, raw target",9,6,0.03,0.9,0.5,20,20.0,136,13.567,8.1
+"XGBoost A, raw target",10,10,0.1,0.9,1.0,5,1.0,20,15.545,5.9
+"XGBoost A, raw target",11,10,0.05,0.7,0.8,20,1.0,50,14.172,7.1
+"XGBoost A, raw target",12,6,0.03,1.0,0.8,1,1.0,66,14.041,5.9
+"XGBoost A, raw target",13,8,0.1,1.0,0.8,1,20.0,23,13.969,4.9
+"XGBoost A, raw target",14,8,0.1,0.7,0.5,20,20.0,25,13.905,4.4
+"XGBoost A, raw target",15,6,0.1,1.0,0.8,20,1.0,44,13.651,4.3
+"XGBoost A, raw target",16,4,0.1,0.9,0.5,20,1.0,45,13.587,4.0
+"XGBoost A, raw target",17,10,0.03,1.0,1.0,20,5.0,86,14.545,10.8
+"XGBoost A, raw target",18,6,0.1,0.7,1.0,5,5.0,27,13.771,4.0
+"XGBoost A, raw target",19,8,0.05,0.7,0.5,1,1.0,38,14.313,5.9
+"XGBoost A, raw target",20,6,0.1,0.9,0.8,20,5.0,32,13.664,4.1
+"XGBoost A, raw target",21,4,0.1,0.9,0.8,5,5.0,43,13.497,3.9
+"XGBoost A, raw target",22,4,0.05,1.0,0.5,5,1.0,83,13.59,5.1
+"XGBoost A, raw target",23,6,0.05,1.0,0.5,1,5.0,70,13.743,5.6
+"XGBoost A, raw target",24,10,0.1,0.7,0.5,20,1.0,35,14.378,5.8
+"XGBoost A, raw target",25,10,0.03,1.0,0.5,5,5.0,64,14.981,9.9
+"XGBoost A, raw target",26,4,0.05,0.9,1.0,20,5.0,99,13.59,6.1
+"XGBoost A, raw target",27,6,0.05,0.9,1.0,1,1.0,46,14.183,5.2
+"XGBoost A, raw target",28,6,0.03,0.7,0.5,20,20.0,128,13.56,8.4
+"XGBoost A, raw target",29,8,0.05,1.0,0.5,20,5.0,53,13.769,6.1
+"XGBoost A, residual to setpoint",0,4,0.1,0.9,0.8,5,20.0,41,13.562,3.8
+"XGBoost A, residual to setpoint",1,4,0.1,0.7,0.5,5,20.0,41,13.521,3.8
+"XGBoost A, residual to setpoint",2,8,0.1,1.0,1.0,5,1.0,12,14.652,4.0
+"XGBoost A, residual to setpoint",3,10,0.05,0.9,0.8,1,20.0,46,14.632,8.9
+"XGBoost A, residual to setpoint",4,10,0.05,0.9,1.0,5,5.0,31,15.052,6.8
+"XGBoost A, residual to setpoint",5,6,0.03,0.7,0.8,20,1.0,109,13.786,6.7
+"XGBoost A, residual to setpoint",6,10,0.1,0.7,0.8,1,20.0,18,14.549,6.8
+"XGBoost A, residual to setpoint",7,8,0.05,0.7,1.0,5,20.0,67,14.181,7.0
+"XGBoost A, residual to setpoint",8,8,0.1,1.0,0.5,5,5.0,22,14.591,4.3
+"XGBoost A, residual to setpoint",9,6,0.03,0.9,0.5,20,20.0,110,13.597,6.8
+"XGBoost A, residual to setpoint",10,10,0.1,0.9,1.0,5,1.0,15,15.481,5.5
+"XGBoost A, residual to setpoint",11,10,0.05,0.7,0.8,20,1.0,27,14.743,5.9
+"XGBoost A, residual to setpoint",12,6,0.03,1.0,0.8,1,1.0,79,14.116,5.7
+"XGBoost A, residual to setpoint",13,8,0.1,1.0,0.8,1,20.0,16,14.176,4.5
+"XGBoost A, residual to setpoint",14,8,0.1,0.7,0.5,20,20.0,42,13.77,4.9
+"XGBoost A, residual to setpoint",15,6,0.1,1.0,0.8,20,1.0,22,13.703,3.6
+"XGBoost A, residual to setpoint",16,4,0.1,0.9,0.5,20,1.0,42,13.428,3.9
+"XGBoost A, residual to setpoint",17,10,0.03,1.0,1.0,20,5.0,59,14.449,9.9
+"XGBoost A, residual to setpoint",18,6,0.1,0.7,1.0,5,5.0,22,13.736,26.9
+"XGBoost A, residual to setpoint",19,8,0.05,0.7,0.5,1,1.0,53,14.486,7.0
+"XGBoost A, residual to setpoint",20,6,0.1,0.9,0.8,20,5.0,20,13.683,3.1
+"XGBoost A, residual to setpoint",21,4,0.1,0.9,0.8,5,5.0,34,13.492,3.2
+"XGBoost A, residual to setpoint",22,4,0.05,1.0,0.5,5,1.0,55,13.575,4.3
+"XGBoost A, residual to setpoint",23,6,0.05,1.0,0.5,1,5.0,51,13.67,5.5
+"XGBoost A, residual to setpoint",24,10,0.1,0.7,0.5,20,1.0,17,14.735,5.0
+"XGBoost A, residual to setpoint",25,10,0.03,1.0,0.5,5,5.0,61,14.865,9.1
+"XGBoost A, residual to setpoint",26,4,0.05,0.9,1.0,20,5.0,73,13.614,5.1
+"XGBoost A, residual to setpoint",27,6,0.05,0.9,1.0,1,1.0,47,13.996,5.0
+"XGBoost A, residual to setpoint",28,6,0.03,0.7,0.5,20,20.0,120,13.632,7.7
+"XGBoost A, residual to setpoint",29,8,0.05,1.0,0.5,20,5.0,42,14.162,5.3
+"XGBoost B (+y_t), residual to y_t",0,4,0.1,0.9,0.8,5,20.0,47,13.638,4.4
+"XGBoost B (+y_t), residual to y_t",1,4,0.1,0.7,0.5,5,20.0,39,13.856,4.2
+"XGBoost B (+y_t), residual to y_t",2,8,0.1,1.0,1.0,5,1.0,16,13.816,4.5
+"XGBoost B (+y_t), residual to y_t",3,10,0.05,0.9,0.8,1,20.0,37,13.821,9.7
+"XGBoost B (+y_t), residual to y_t",4,10,0.05,0.9,1.0,5,5.0,28,13.939,7.5
+"XGBoost B (+y_t), residual to y_t",5,6,0.03,0.7,0.8,20,1.0,68,13.525,5.9
+"XGBoost B (+y_t), residual to y_t",6,10,0.1,0.7,0.8,1,20.0,19,13.893,7.4
+"XGBoost B (+y_t), residual to y_t",7,8,0.05,0.7,1.0,5,20.0,38,13.74,6.2
+"XGBoost B (+y_t), residual to y_t",8,8,0.1,1.0,0.5,5,5.0,17,13.659,4.6
+"XGBoost B (+y_t), residual to y_t",9,6,0.03,0.9,0.5,20,20.0,106,13.488,7.2
+"XGBoost B (+y_t), residual to y_t",10,10,0.1,0.9,1.0,5,1.0,12,14.294,6.1
+"XGBoost B (+y_t), residual to y_t",11,10,0.05,0.7,0.8,20,1.0,32,13.661,6.5
+"XGBoost B (+y_t), residual to y_t",12,6,0.03,1.0,0.8,1,1.0,83,13.588,6.6
+"XGBoost B (+y_t), residual to y_t",13,8,0.1,1.0,0.8,1,20.0,23,13.716,5.5
+"XGBoost B (+y_t), residual to y_t",14,8,0.1,0.7,0.5,20,20.0,22,13.734,5.1
+"XGBoost B (+y_t), residual to y_t",15,6,0.1,1.0,0.8,20,1.0,27,13.471,4.6
+"XGBoost B (+y_t), residual to y_t",16,4,0.1,0.9,0.5,20,1.0,42,13.75,5.0
+"XGBoost B (+y_t), residual to y_t",17,10,0.03,1.0,1.0,20,5.0,54,13.795,9.1
+"XGBoost B (+y_t), residual to y_t",18,6,0.1,0.7,1.0,5,5.0,20,13.621,4.3
+"XGBoost B (+y_t), residual to y_t",19,8,0.05,0.7,0.5,1,1.0,29,13.493,5.8
+"XGBoost B (+y_t), residual to y_t",20,6,0.1,0.9,0.8,20,5.0,23,13.542,4.3
+"XGBoost B (+y_t), residual to y_t",21,4,0.1,0.9,0.8,5,5.0,41,13.598,4.7
+"XGBoost B (+y_t), residual to y_t",22,4,0.05,1.0,0.5,5,1.0,100,13.659,6.3
+"XGBoost B (+y_t), residual to y_t",23,6,0.05,1.0,0.5,1,5.0,38,13.652,4.9
+"XGBoost B (+y_t), residual to y_t",24,10,0.1,0.7,0.5,20,1.0,18,13.7,5.4
+"XGBoost B (+y_t), residual to y_t",25,10,0.03,1.0,0.5,5,5.0,51,13.823,9.2
+"XGBoost B (+y_t), residual to y_t",26,4,0.05,0.9,1.0,20,5.0,86,13.657,6.3
+"XGBoost B (+y_t), residual to y_t",27,6,0.05,0.9,1.0,1,1.0,47,13.666,5.9
+"XGBoost B (+y_t), residual to y_t",28,6,0.03,0.7,0.5,20,20.0,92,13.517,7.7
+"XGBoost B (+y_t), residual to y_t",29,8,0.05,1.0,0.5,20,5.0,48,13.573,6.5

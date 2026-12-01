@@ -1,0 +1,7 @@
+group,family,iters,nll,nonfinite,crps,cov95,width95,pit_ks
+steady,Normal,76,2.948,0,1.4472,0.984,15.34,0.471
+steady,Laplace,305,1.138,0,0.7445,0.981,3.92,0.327
+steady,Student-t df=3,31,-0.582,0,0.6676,0.925,0.4,0.339
+not_steady,Normal,83,4.162,0,11.8549,0.945,78.1,0.103
+not_steady,Laplace,128,3.509,0,10.1515,0.93,68.01,0.177
+not_steady,Student-t df=3,139,3.817,0,11.2649,0.927,78.73,0.174

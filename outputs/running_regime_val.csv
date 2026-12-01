@@ -1,0 +1,10 @@
+model,rows,n,crps,cov95,width95,mae
+gated Laplace NGBoost (5-seed ensemble),all rows,22612,2.663,0.969,17.7,2.897
+gated Laplace NGBoost (5-seed ensemble),running (target > 0),20115,1.938,0.982,10.5,2.256
+gated Laplace NGBoost (5-seed ensemble),off (target = 0),2497,8.504,0.865,75.5,8.057
+LightGBM quantile,all rows,22612,2.468,0.977,24.2,2.996
+LightGBM quantile,running (target > 0),20115,1.562,0.99,16.2,2.354
+LightGBM quantile,off (target = 0),2497,9.765,0.878,88.8,8.164
+persistence + empirical quantiles by regime,all rows,22612,3.043,0.96,23.1,3.634
+persistence + empirical quantiles by regime,running (target > 0),20115,2.596,0.969,13.4,3.249
+persistence + empirical quantiles by regime,off (target = 0),2497,6.645,0.887,102.0,6.73

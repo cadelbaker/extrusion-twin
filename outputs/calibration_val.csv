@@ -1,0 +1,11 @@
+model,group,n,mean_abs_err,F(0.025),F(0.1),F(0.25),F(0.5),F(0.75),F(0.9),F(0.975)
+gated Laplace NGBoost,all,22612,0.157,0.017,0.029,0.057,0.421,0.94,0.968,0.984
+gated Laplace NGBoost,steady,18051,0.19,0.0,0.004,0.019,0.392,0.976,0.987,0.998
+gated Laplace NGBoost,recipe_change,687,0.058,0.047,0.086,0.154,0.431,0.71,0.885,0.917
+gated Laplace NGBoost,startup,1377,0.178,0.0,0.007,0.037,0.282,0.566,0.704,0.813
+gated Laplace NGBoost,off,2497,0.132,0.139,0.206,0.313,0.704,0.947,1.0,1.0
+LightGBM quantile,all,22612,0.071,0.014,0.042,0.151,0.554,0.806,0.961,0.991
+LightGBM quantile,steady,18051,0.084,0.0,0.015,0.115,0.534,0.802,0.969,0.997
+LightGBM quantile,recipe_change,687,0.026,0.003,0.105,0.263,0.521,0.726,0.885,0.917
+LightGBM quantile,startup,1377,0.153,0.0,0.004,0.072,0.296,0.543,0.829,0.932
+LightGBM quantile,off,2497,0.206,0.122,0.241,0.425,0.852,1.0,1.0,1.0

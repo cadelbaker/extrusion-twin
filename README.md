@@ -8,6 +8,25 @@ A regime-gated NGBoost ensemble (Laplace output, separate steady and not-steady 
 
 The tag `paper-submitted` marks the code used for the submitted paper. The tag `v1-frozen` marks the frozen models and settings before the single test-set evaluation.
 
+## Project structure
+
+```
+extrusion-twin/
+├── src/                   All implementation, training, testing and evaluation code
+├── tests/                 Unit tests (pytest): metrics, pipeline, regimes, rolling features
+├── aws/                   Lambda reader that serves replayed forecasts to IoT TwinMaker
+├── artifacts/dt10/        ngb_best.json, the tuned NGBoost settings (models are not tracked)
+├── outputs/               Numerical results (.csv, .txt)
+│   ├── figs/              Validation figures, workflow diagram, NGBoost vs LightGBM, dashboards
+│   ├── figs_test/         Test-set figures
+│   └── figs_shap/         SHAP surrogate figures
+├── data/                  Place extrusion.csv here (not tracked; see Data)
+├── config.yaml            Main settings (10-minute horizon); config_dt*.yaml for the horizon sweep
+├── freeze_manifest.json   SHA-256 hashes of the frozen models and settings
+├── run_sweep.bat          Runs the 2, 30 and 60 minute horizon sweep
+└── requirements.txt       Pinned dependencies
+```
+
 ## Setup
 
 Use Python 3.11 (tested). Python 3.12 or newer has no prebuilt wheels for some pinned packages and the install fails. From the repo root:
@@ -63,6 +82,9 @@ python src/test_paired.py
 | SHAP surrogates and figure | `shap_surrogate.py`, `figures_shap_col.py` | validation |
 | Replay files for the digital twin | `test_eval.py` (test), `export_replay.py` (validation); Lambda reader in `aws/` | test, validation |
 | Checks: metrics, leakage, spot check | `check_metric.py`, `audit_leakage.py`, `spot_check.py`, `tests/` | |
+| Software and hardware used | `env_report.py` (output in `outputs/env_report.txt`) | |
+
+Figures are saved as PNG (and PDF for LaTeX) in `outputs/figs*`. Two paper figures were drawn outside this pipeline and are included as files only: the workflow diagram (`outputs/figs/framework_pipeline.png`) and the NGBoost versus LightGBM comparison by regime (`outputs/figs/ngb_vs_lgbm.png`), which plots test-set results.
 
 ## License
 
